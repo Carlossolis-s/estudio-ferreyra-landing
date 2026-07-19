@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ferreyra & Asociados — Estudio Contable en Córdoba | Presencial y Online</title>
+<meta name="description" content="Te acompañamos con tus impuestos, tu monotributo o tu empresa para que vos te dediques a tu negocio. 15 años de experiencia, matriculados en el Consejo Profesional. Atención presencial en Córdoba y online en todo el país.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Ferreyra & Asociados — Estudio Contable">
+<meta property="og:description" content="Te acompañamos con tus impuestos para que vos te dediques a tu negocio. Atención presencial en Córdoba y online en todo el país.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --blue-primary: #1E3A8A;
+    --blue-accent: #3B82F6;
+    --blue-bg: #EFF6FF;
+    --text-dark: #1F2937;
+    --text-gray: #6B7280;
+    --white: #FFFFFF;
+    --success: #10B981;
+
+    --radius-sm: 12px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 2px 8px rgba(30, 58, 138, 0.08);
+    --shadow-md: 0 8px 24px rgba(30, 58, 138, 0.12);
+
+    --font-heading: 'Plus Jakarta Sans', 'Manrope', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  a { color: inherit; text-decoration: none; }
+
+  h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--text-dark);
+  }
+
+  section { padding: 5rem 1.5rem; }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-alt { background: var(--blue-bg); }
+
+  .eyebrow {
+    display: inline-block;
+    color: var(--blue-accent);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.6rem, 4vw, 2.25rem);
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    color: var(--text-gray);
+    font-size: 1.05rem;
+    max-width: 640px;
+    margin-bottom: 3rem;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.6rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.98rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:focus-visible { outline: 3px solid var(--blue-accent); outline-offset: 2px; }
+
+  .btn-whatsapp {
+    background: var(--success);
+    color: var(--white);
+    box-shadow: var(--shadow-sm);
+  }
+  .btn-whatsapp:hover { background: #0ea371; box-shadow: var(--shadow-md); }
+
+  .btn-primary {
+    background: var(--blue-primary);
+    color: var(--white);
+    box-shadow: var(--shadow-sm);
+  }
+  .btn-primary:hover { background: #16306f; box-shadow: var(--shadow-md); }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--blue-primary);
+    border: 1.5px solid var(--blue-primary);
+  }
+  .btn-outline:hover { background: var(--blue-bg); }
+
+  .btn-block { width: 100%; justify-content: center; }
+
+  /* NAVBAR */
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #E5EAF5;
+  }
+
+  .navbar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: var(--blue-primary);
+  }
+  .logo span { color: var(--blue-accent); }
+
+  .nav-links {
+    display: none;
+    align-items: center;
+    gap: 2rem;
+  }
+  .nav-links a {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    transition: color 0.15s ease;
+  }
+  .nav-links a:hover { color: var(--blue-accent); }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .nav-cta { display: none; }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+  .hamburger span {
+    display: block;
+    height: 2.5px;
+    width: 24px;
+    background: var(--blue-primary);
+    border-radius: 2px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+  .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+  .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.5rem 1.5rem 1.5rem;
+    border-bottom: 1px solid #E5EAF5;
+    background: var(--white);
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    padding: 0.85rem 0.25rem;
+    font-weight: 600;
+    border-bottom: 1px solid #F0F3FA;
+  }
+  .mobile-menu .btn { margin-top: 0.75rem; }
+
+  @media (min-width: 900px) {
+    .nav-links { display: flex; }
+    .nav-cta { display: inline-flex; }
+    .hamburger { display: none; }
+    .mobile-menu { display: none !important; }
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(180deg, var(--blue-bg) 0%, var(--white) 100%);
+    padding: 4rem 1.5rem 4.5rem;
+  }
+  .hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 2.5rem;
+  }
+  .hero-content h1 {
+    font-size: clamp(2rem, 5.5vw, 3.1rem);
+    margin-bottom: 1.25rem;
+  }
+  .hero-content h1 .accent { color: var(--blue-accent); }
+  .hero-content p {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    max-width: 560px;
+    margin-bottom: 2rem;
+  }
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .trust-strip {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: var(--white);
+    border: 1px solid #E5EAF5;
+    border-radius: var(--radius-sm);
+    padding: 0.9rem 1.1rem;
+    box-shadow: var(--shadow-sm);
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+  .trust-item svg { flex-shrink: 0; color: var(--blue-accent); }
+
+  .hero-visual {
+    background: var(--white);
+    border: 1px solid #E5EAF5;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 0.75rem;
+  }
+  .hero-visual-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+  }
+
+  @media (min-width: 900px) {
+    .hero-inner { grid-template-columns: 1.1fr 0.9fr; align-items: center; }
+    .trust-strip { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  /* SERVICIOS */
+  .services-grid {
+    display: grid;
+    gap: 1.75rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 760px) {
+    .services-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .service-card {
+    background: var(--white);
+    border: 1px solid #E5EAF5;
+    border-radius: var(--radius-lg);
+    padding: 2rem 1.75rem;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+  .service-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-sm);
+    background: var(--blue-bg);
+    color: var(--blue-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+  .service-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+  }
+  .service-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .service-card li {
+    display: flex;
+    gap: 0.6rem;
+    color: var(--text-gray);
+    font-size: 0.95rem;
+  }
+  .service-card li svg { flex-shrink: 0; margin-top: 3px; color: var(--success); }
+
+  /* NOSOTROS / CONFIANZA */
+  .badges-row {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+    margin-bottom: 3.5rem;
+  }
+  @media (min-width: 760px) {
+    .badges-row { grid-template-columns: repeat(4, 1fr); }
+  }
+  .badge-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem 1.5rem;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+  }
+  .badge-card svg { color: var(--blue-accent); margin-bottom: 0.85rem; }
+  .badge-card strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    margin-bottom: 0.35rem;
+  }
+  .badge-card span { color: var(--text-gray); font-size: 0.88rem; }
+
+  .partners {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    margin-bottom: 3.5rem;
+  }
+  @media (min-width: 700px) {
+    .partners { grid-template-columns: 1fr 1fr; }
+  }
+  .partner-card {
+    background: var(--white);
+    border: 1px solid #E5EAF5;
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    display: flex;
+    gap: 1.1rem;
+    align-items: flex-start;
+    box-shadow: var(--shadow-sm);
+  }
+  .partner-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid var(--blue-bg);
+  }
+  .partner-card h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
+  .partner-card p { color: var(--text-gray); font-size: 0.9rem; }
+  .partner-card .matricula {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--blue-primary);
+    background: var(--blue-bg);
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+  }
+
+  .testimonials {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 760px) {
+    .testimonials { grid-template-columns: repeat(3, 1fr); }
+  }
+  .testimonial-card {
+    background: var(--white);
+    border: 1px solid #E5EAF5;
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .testimonial-card p.quote {
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: auto;
+  }
+  .testimonial-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--blue-bg);
+    color: var(--blue-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-family: var(--font-heading);
+    flex-shrink: 0;
+  }
+  .testimonial-author strong { display: block; font-size: 0.9rem; }
+  .testimonial-author span { color: var(--text-gray); font-size: 0.8rem; }
+
+  /* CONTACTO */
+  .contact-grid {
+    display: grid;
+    gap: 2.5rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 940px) {
+    .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+  }
+
+  .contact-form {
+    background: var(--white);
+    border: 1px solid #E5EAF5;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .field { display: flex; flex-direction: column; gap: 0.4rem; }
+  .field label {
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  .field .hint { color: var(--text-gray); font-weight: 400; font-size: 0.82rem; }
+
+  .field input,
+  .field select,
+  .field textarea {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.75rem 0.95rem;
+    border: 1.5px solid #DCE4F5;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--text-dark);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .field input:focus,
+  .field select:focus,
+  .field textarea:focus {
+    outline: none;
+    border-color: var(--blue-accent);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  }
+  .field textarea { resize: vertical; min-height: 90px; }
+
+  .field-row {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 520px) {
+    .field-row { grid-template-columns: 1fr 1fr; }
+  }
+
+  .radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .radio-pill {
+    position: relative;
+  }
+  .radio-pill input {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    cursor: pointer;
+  }
+  .radio-pill span {
+    display: inline-block;
+    padding: 0.5rem 0.9rem;
+    border: 1.5px solid #DCE4F5;
+    border-radius: 999px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--text-gray);
+    transition: all 0.15s ease;
+  }
+  .radio-pill input:checked + span {
+    background: var(--blue-primary);
+    border-color: var(--blue-primary);
+    color: var(--white);
+  }
+  .radio-pill input:focus-visible + span {
+    outline: 3px solid var(--blue-accent);
+    outline-offset: 2px;
+  }
+
+  .form-note {
+    font-size: 0.8rem;
+    color: var(--text-gray);
+    text-align: center;
+  }
+
+  .form-success {
+    display: none;
+    align-items: flex-start;
+    gap: 0.75rem;
+    background: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    color: #047857;
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .form-success.show { display: flex; }
+  .form-success svg { flex-shrink: 0; margin-top: 2px; }
+
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .info-card {
+    background: var(--blue-bg);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+  }
+  .info-card h3 { font-size: 1.05rem; margin-bottom: 1.1rem; }
+  .info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-bottom: 1rem;
+  }
+  .info-row:last-child { margin-bottom: 0; }
+  .info-row svg { color: var(--blue-primary); flex-shrink: 0; margin-top: 2px; }
+  .info-row strong { display: block; font-size: 0.9rem; }
+  .info-row span { color: var(--text-gray); font-size: 0.87rem; }
+
+  .map-card {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid #E5EAF5;
+    line-height: 0;
+  }
+  .map-card iframe {
+    width: 100%;
+    height: 260px;
+    border: 0;
+  }
+
+  .price-note {
+    background: var(--white);
+    border: 1px dashed #B9CDF5;
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.1rem;
+    font-size: 0.87rem;
+    color: var(--text-gray);
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--blue-primary);
+    color: #DCE6FB;
+    padding: 3rem 1.5rem 2rem;
+  }
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  @media (min-width: 760px) {
+    .footer-inner { flex-direction: row; justify-content: space-between; align-items: flex-start; }
+  }
+  .footer-brand { font-family: var(--font-heading); font-weight: 800; color: var(--white); font-size: 1.2rem; margin-bottom: 0.6rem; }
+  .footer-inner p { font-size: 0.85rem; max-width: 340px; }
+  .footer-links { display: flex; flex-direction: column; gap: 0.6rem; }
+  .footer-links a { font-size: 0.88rem; transition: color 0.15s ease; }
+  .footer-links a:hover { color: var(--white); }
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 2rem auto 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    font-size: 0.78rem;
+    text-align: center;
+    color: #B7C8ED;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="navbar-inner">
+    <a href="#inicio" class="logo">Ferreyra <span>&</span> Asociados</a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Confianza</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-whatsapp nav-cta" href="https://wa.me/5493515550000?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.336-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+        WhatsApp
+      </a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Confianza</a>
+    <a href="#contacto">Contacto</a>
+    <a class="btn btn-whatsapp btn-block" href="https://wa.me/5493515550000?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.336-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+      Escribinos por WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <h1>Te acompañamos con tus impuestos para que vos te enfoques en <span class="accent">tu negocio</span>.</h1>
+      <p>Atendemos presencial en Córdoba y por videollamada a clientes de todo el país. Nada de jerga complicada: te explicamos todo en criollo y te avisamos antes de cada vencimiento.</p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-whatsapp" href="https://wa.me/5493515550000?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.336-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+          Escribinos por WhatsApp
+        </a>
+        <a class="btn btn-outline" href="#contacto">Dejanos tus datos</a>
+      </div>
+
+      <div class="trust-strip">
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          15 años de experiencia
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+          Matriculados en el Consejo Profesional
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg>
+          Presencial y online, en todo el país
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img class="hero-visual-img" src="imagenes/estudio-contable.avif" alt="Equipo y oficina de Ferreyra & Asociados en Córdoba" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="container">
+    <span class="eyebrow">En qué te ayudamos</span>
+    <h2 class="section-title">Elegí en qué momento estás</h2>
+    <p class="section-subtitle">No importa si recién arrancás o si ya tenés todo funcionando: te acompañamos en la etapa en la que estés, sin vueltas.</p>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M2 12h20"/></svg>
+        </div>
+        <h3>Para empezar tu emprendimiento o empresa</h3>
+        <ul>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Te damos de alta y hacemos todos los trámites iniciales
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Te ayudamos a inscribirte en monotributo sin dolores de cabeza
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Te asesoramos si estás pensando en armar una empresa
+          </li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v0M16 4v0"/></svg>
+        </div>
+        <h3>Para el día a día de tu negocio</h3>
+        <ul>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Nos ocupamos de tus impuestos y de que no se te pase ningún vencimiento
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Presentamos tus declaraciones juradas sin que tengas que entender los formularios
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Armamos tus balances y te los explicamos en criollo
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Te asesoramos antes de tomar decisiones que impacten en tus impuestos
+          </li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M2 20c0-3.3 3.1-6 7-6s7 2.7 7 6"/><circle cx="17" cy="8" r="3" opacity="0.5"/></svg>
+        </div>
+        <h3>Para cuidar a tu equipo</h3>
+        <ul>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Nos ocupamos de pagarle bien y en fecha a tu equipo
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Calculamos los recibos de sueldo sin errores ni sorpresas
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Te mantenemos al día con las cargas sociales
+          </li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS / CONFIANZA -->
+<section class="section-alt" id="nosotros">
+  <div class="container">
+    <span class="eyebrow">Por qué confiar en nosotros</span>
+    <h2 class="section-title">15 años acompañando a gente como vos</h2>
+    <p class="section-subtitle">Somos un equipo de 5 personas, con dos socios matriculados en el Consejo Profesional de Ciencias Económicas. Así de simple: hacemos las cosas bien y te lo explicamos siempre en criollo.</p>
+
+    <div class="badges-row">
+      <div class="badge-card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        <strong>15 años</strong>
+        <span>de experiencia en el mercado</span>
+      </div>
+      <div class="badge-card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+        <strong>Matriculados</strong>
+        <span>en el Consejo Profesional de Cs. Económicas</span>
+      </div>
+      <div class="badge-card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+        <strong>Oficina en Córdoba</strong>
+        <span>atención presencial en el centro</span>
+      </div>
+      <div class="badge-card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg>
+        <strong>Todo el país</strong>
+        <span>por videollamada, sin moverte de tu casa</span>
+      </div>
+    </div>
+
+    <div class="partners">
+      <div class="partner-card">
+        <img class="partner-avatar" src="imagenes/Marina-ferreyra.webp" alt="Foto de Cra. Marina Ferreyra">
+        <div>
+          <h3>Cra. Marina Ferreyra</h3>
+          <p>Socia fundadora. Especialista en acompañar a emprendedores que recién arrancan.</p>
+          <span class="matricula">Matriculada — Consejo Profesional de Cs. Económicas</span>
+        </div>
+      </div>
+      <div class="partner-card">
+        <img class="partner-avatar" src="imagenes/Diego-lopez.webp" alt="Foto de Cr. Diego López">
+        <div>
+          <h3>Cr. Diego López</h3>
+          <p>Socio. Se ocupa de que las empresas y pymes estén siempre en regla, sin sobresaltos.</p>
+          <span class="matricula">Matriculado — Consejo Profesional de Cs. Económicas</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonios de ejemplo: reemplazar por testimonios reales de clientes antes de publicar -->
+    <div class="testimonials">
+      <div class="testimonial-card">
+        <p class="quote">"Les mandé todo por WhatsApp sin entender nada de lo que tenía que hacer y ellos me lo explicaron como si fuera la primera vez que alguien me hablaba en criollo de impuestos. Hoy ya sé de qué hablo cuando me preguntan por el monotributo."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">L</div>
+          <div>
+            <strong>Lucas</strong>
+            <span>Dueño de un emprendimiento de indumentaria online</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p class="quote">"Veníamos de un estudio que nunca nos avisaba nada y terminábamos pagando multas por vencimientos que ni sabíamos que existían. Con Ferreyra & Asociados nos escriben antes de que se venza cualquier cosa, todo por WhatsApp."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">S</div>
+          <div>
+            <strong>Sofía</strong>
+            <span>Socia de una pyme de insumos gastronómicos</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p class="quote">"Soy monotributista y siempre le tuve miedo a los papeles. Con ellos hago todo por videollamada, me explican cada paso sin apurarme y nunca me sentí juzgado por no entender algo."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div>
+            <strong>Rocío</strong>
+            <span>Monotributista, da clases particulares de forma independiente</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <span class="eyebrow">Hablemos</span>
+    <h2 class="section-title">Contanos tu situación y te contactamos</h2>
+    <p class="section-subtitle">Completá el formulario o escribinos directo por WhatsApp. Así llegamos a la primera charla ya sabiendo en qué te podemos ayudar.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre y apellido</label>
+          <input type="text" id="nombre" name="nombre" required autocomplete="name">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="telefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="telefono" name="telefono" required autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="situacion">¿En qué situación estás?</label>
+          <select id="situacion" name="situacion" required>
+            <option value="" disabled selected>Elegí una opción</option>
+            <option value="arrancar">Estoy por arrancar un emprendimiento o empresa</option>
+            <option value="tengo-negocio">Ya tengo un negocio y necesito ayuda con lo contable/impositivo</option>
+            <option value="sueldos">Necesito ayuda con la liquidación de sueldos de mi equipo</option>
+            <option value="no-se">Todavía no sé bien qué necesito, quiero que me asesoren</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="condicion">¿Sos monotributista, autónomo o tenés una empresa? <span class="hint">(opcional)</span></label>
+          <select id="condicion" name="condicion">
+            <option value="" selected>Elegí una opción</option>
+            <option value="monotributista">Monotributista</option>
+            <option value="autonomo">Autónomo</option>
+            <option value="empresa">Empresa (S.A. / S.R.L.)</option>
+            <option value="nada">Todavía no tengo nada armado</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="mensaje">Contanos brevemente tu situación <span class="hint">(opcional)</span></label>
+          <textarea id="mensaje" name="mensaje" placeholder="Ej: tengo un local de indumentaria y no sé cómo empezar a facturar"></textarea>
+        </div>
+
+        <div class="field">
+          <label id="preferenciaLabel">Preferencia de contacto <span class="hint">(opcional)</span></label>
+          <div class="radio-group" role="group" aria-labelledby="preferenciaLabel">
+            <label class="radio-pill">
+              <input type="radio" name="preferencia" value="videollamada">
+              <span>Prefiero videollamada</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="preferencia" value="oficina">
+              <span>Prefiero venir a la oficina</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="preferencia" value="rapido">
+              <span>Lo que sea más rápido</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Enviar y que me contacten</button>
+        <p class="form-note">No te vamos a pedir CUIT, contraseñas ni ningún dato sensible acá. Solo lo justo para poder ayudarte.</p>
+
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <span>¡Listo! Ya recibimos tus datos. Te vamos a contactar a la brevedad.</span>
+        </div>
+      </form>
+
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>También podés escribirnos directo</h3>
+          <div class="info-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+54 351 555-0000</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            <div>
+              <strong>Email</strong>
+              <span>contacto@ferreyraasociados.com.ar</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <strong>Oficina en Córdoba</strong>
+              <span>Av. Colón 1234, Piso 3, Oficina B — Centro</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div>
+              <strong>Horario de atención</strong>
+              <span>Lunes a viernes de 9 a 18 hs</span>
+            </div>
+          </div>
+          <a class="btn btn-whatsapp btn-block" style="margin-top: 1.25rem;" href="https://wa.me/5493515550000?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.336-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            src="https://maps.google.com/maps?q=Av.+Col%C3%B3n+1234%2C+C%C3%B3rdoba%2C+Argentina&output=embed"
+            title="Ubicación de la oficina de Ferreyra & Asociados en Av. Colón 1234, Córdoba"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <p class="price-note">¿Cuánto cuesta? Cada caso es distinto, por eso preferimos charlar primero y entender tu situación antes de hablar de números.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Ferreyra & Asociados</div>
+      <p>Estudio contable con 15 años de experiencia. Cra. Marina Ferreyra y Cr. Diego López, matriculados en el Consejo Profesional de Ciencias Económicas.</p>
+    </div>
+    <nav class="footer-links" aria-label="Navegación de pie de página">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Confianza</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 Ferreyra & Asociados. Todos los derechos reservados.
+  </div>
+</footer>
+
+<script>
+  // Menú mobile
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburgerBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
+    hamburgerBtn.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+  });
+
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburgerBtn.setAttribute('aria-expanded', 'false');
+      hamburgerBtn.setAttribute('aria-label', 'Abrir menú');
+    });
+  });
+
+  // Simulación de envío de formulario
+  const contactForm = document.getElementById('contactForm');
+  const formSuccess = document.getElementById('formSuccess');
+
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    if (!contactForm.checkValidity()) {
+      contactForm.reportValidity();
+      return;
+    }
+
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Enviando...';
+
+    setTimeout(() => {
+      formSuccess.classList.add('show');
+      contactForm.reset();
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Enviar y que me contacten';
+      formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 700);
+  });
+</script>
+
+</body>
+</html>
